@@ -1,0 +1,48 @@
+:root { --paper:#fff; --sunk:#f5f5f5; --ink:#1e1e1e; --muted:#6b6b6b; --line:#e4e4e4; --gold:#ffc800; --up:#0b8a53; --down:#c22f25; --key:#1e1e1e; --key-ink:#fff; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --paper:#0e0e0e; --sunk:#1b1b1b; --ink:#f2f2f2; --muted:#a3a3a3; --line:#2b2b2b; --gold:#f7c600; --up:#2fd08a; --down:#ff6b5f; --key:#f2f2f2; --key-ink:#121212; } }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; min-height: 100dvh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+header, main, footer { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 12px; }
+.brand { color: inherit; text-decoration: none; font-weight: 600; letter-spacing: -.01em; }
+.brand span { color: var(--muted); font-weight: 400; margin-left: 6px; }
+.right { display: flex; align-items: center; gap: 12px; }
+.net { color: var(--muted); font-size: 14px; }
+main { flex: 1; padding-top: 40px; padding-bottom: 72px; }
+footer { color: var(--muted); font-size: 14px; padding-top: 20px; padding-bottom: 28px; border-top: 1px solid var(--line); }
+h1 { font-size: clamp(32px, 5.4vw, 52px); line-height: 1.06; letter-spacing: -.035em; font-weight: 600; text-wrap: balance; max-width: 16ch; }
+h2 { font-size: 20px; letter-spacing: -.015em; font-weight: 600; }
+.lead { color: var(--muted); font-size: 18px; max-width: 54ch; margin-top: 16px; text-wrap: pretty; }
+.cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; margin-top: 44px; align-items: start; }
+@media (max-width: 800px) { .cols { grid-template-columns: 1fr; gap: 36px; } main { padding-top: 24px; } .brand span, .net { display: none; } }
+button { font: inherit; font-weight: 550; border: 0; border-radius: 12px; min-height: 46px; padding: 0 20px; background: var(--key); color: var(--key-ink); cursor: pointer; transition: transform .14s cubic-bezier(.23,1,.32,1), opacity .14s; }
+button:active { transform: scale(.98); }
+button:disabled { opacity: .45; cursor: default; transform: none; }
+button.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); min-height: 42px; padding: 0 14px; font-size: 15px; }
+button.gold { background: var(--gold); color: #1e1e1e; }
+button.wide { width: 100%; margin-top: 12px; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+label { display: block; font-size: 14px; color: var(--muted); }
+input { font: inherit; font-size: 16px; width: 100%; height: 46px; margin-top: 6px; border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; background: var(--paper); color: var(--ink); }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+form button { grid-column: 1 / -1; }
+.panel { background: var(--sunk); border-radius: 20px; padding: 24px; }
+.panel h2 { margin-bottom: 16px; }
+dl { display: grid; }
+dl div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-top: 1px solid var(--line); }
+dl div:first-child { border-top: 0; padding-top: 0; }
+dt { color: var(--muted); } dd { text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.seal { display: inline-flex; align-items: center; gap: 7px; }
+.seal svg { width: 15px; height: 15px; }
+.big { font-size: clamp(38px, 6vw, 60px); letter-spacing: -.04em; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sub { color: var(--muted); margin-top: 10px; }
+.stack { display: grid; gap: 14px; }
+.row { display: flex; gap: 10px; } .row input { margin-top: 0; } .row button { white-space: nowrap; }
+.note { font-size: 14px; color: var(--muted); text-wrap: pretty; }
+#status { min-height: 24px; font-size: 15px; } #status.bad { color: var(--down); } #status.good { color: var(--up); }
+.howto { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.howto h2 { font-size: 17px; } .howto p { color: var(--muted); margin-top: 6px; }
+@media (max-width: 800px) { .howto { grid-template-columns: 1fr; gap: 22px; margin-top: 48px; } form { grid-template-columns: 1fr; } }
+a { color: inherit; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

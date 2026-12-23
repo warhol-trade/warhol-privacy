@@ -1,0 +1,6 @@
+{
+  "name": "warhol-privacy-pools", "private": true, "type": "module", "license": "MIT",
+  "scripts": { "pool": "tsx cli.ts", "test": "tsx test.ts" },
+  "dependencies": { "@0xbow/privacy-pools-v2-sdk": "1.1.0", "@zk-kit/lean-imt": "2.2.4", "circomlibjs": "0.1.7", "viem": "^2.0.0" },
+  "devDependencies": { "tsx": "^4.0.0" }
+}

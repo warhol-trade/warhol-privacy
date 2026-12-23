@@ -1,0 +1,10 @@
+node_modules
+.env*
+.notes
+.circuits
+out
+cache
+broadcast
+dependencies
+dist
+.DS_Store

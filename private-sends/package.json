@@ -1,0 +1,16 @@
+{
+  "name": "warhol-private-sends",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsx test.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.7",
+    "@scure/base": "^2.4.0",
+    "viem": "^2.57.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+{ "name": "warhol-sealed-launch", "compatibility_date": "2026-12-01", "assets": { "directory": "./dist" }, "routes": [{ "pattern": "sealed.warhol.trade", "custom_domain": true }], "workers_dev": false }
